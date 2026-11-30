@@ -19,7 +19,7 @@ describe("first e2e test suite", () => {
 
   it("should navigate to services page", async () => {
     await browser.url("https://www.epam.com");
-    const links = await $$('.top-navigation__item-link.js-op[href="/services"]');
+    const links = await $$('//a[contains(@class,"top-navigation__item-link") and contains(@class,"js-op") and @href="/services"]');
     await links[0].click();
     await expect(browser).toHaveTitle("Services | EPAM");
   })
