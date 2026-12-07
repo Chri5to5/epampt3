@@ -24,7 +24,7 @@ exports.config = {
     //
     specs: [
         // ToDo: define location for spec files here
-        "src/specs/**/*.spec.js"
+        "src/features/**/*.feature"
     ],
     // Patterns to exclude.
     exclude: [
@@ -125,7 +125,7 @@ exports.config = {
     //
     // Make sure you have the wdio adapter package for the specific framework installed
     // before running any tests.
-    framework: 'mocha',
+    framework: 'cucumber',
     
     //
     // The number of times to retry the entire specfile when it fails as a whole
@@ -153,10 +153,10 @@ exports.config = {
             disableWebdriverScreenshotsReporting: true,
         }]],
 
-    // Options to be passed to Mocha.
-    // See the full list at http://mochajs.org/
-    mochaOpts: {
-        ui: 'bdd',
+    // Options to be passed to Cucumber.
+    // See the full list at https://github.com/cucumber/cucumber-js
+    cucumberOpts: {
+        require: ['./src/steps/**/*.js'],
         timeout: 60000
     },
 
