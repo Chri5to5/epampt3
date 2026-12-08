@@ -11,26 +11,26 @@ describe("first e2e test suite", () => {
   });
 
   it("should open www.epam.com", async () => {
-    await expect(browser).toHaveTitle("EPAM | Software Engineering & Product Development Services")
-  })
+    await expect(browser).toHaveTitle("EPAM | Software Engineering & Product Development Services");
+  });
 
   it("should open burger menu",  async () => {
     await homepage.header.openBurgerMenu();
     await expect(homepage.header.burgerContent).toBeDisplayed();
-  })
+  });
 
   it("should navigate to services page", async () => {
     await homepage.header.goTo("/services");
     await expect(browser).toHaveTitle("Services | EPAM");
-  })
+  });
 
   it("should navigate to careers page", async () => {
     await homepage.header.goTo("/careers");
     await expect(browser).toHaveTitle("Explore Professional Growth Opportunities | EPAM Careers");
-  })
+  });
 
   it("should navigate to about page", async () => {
     await homepage.header.goTo("/about");
     await expect(browser).toHaveTitle("One of the Fastest-Growing Public Tech Companies | About EPAM");
-  })
-})
+  });
+});
