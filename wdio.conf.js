@@ -258,17 +258,6 @@ exports.config = {
     /**
  * Function to be executed after a Cucumber step.
  */
-afterStep: async function (step, scenario, { passed }) {
-    if (!passed) {
-        const screenshot = await browser.takeScreenshot();
-        allureReporter.addAttachment(
-            'Screenshot on failure',
-            Buffer.from(screenshot, 'base64'),
-            'image/png'
-        );
-    }
-},
-
 
     /**
      * Hook that gets executed after the suite has ended
