@@ -1,5 +1,5 @@
 const { Given, When, Then } = require("@wdio/cucumber-framework");
-const homePage = require("../po/home-page");
+const homePage = require("../po/pages/home-page");
 
 Given("I am on the EPAM home page", async () => {
   await homePage.open();
