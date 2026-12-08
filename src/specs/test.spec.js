@@ -3,7 +3,7 @@
  * 2. validate the page's title
  */
 
-const homepage = require("../po/home-page");
+const homepage = require("../po/pages/home-page");
 
 describe("first e2e test suite", () => {
   beforeEach(async () => {
