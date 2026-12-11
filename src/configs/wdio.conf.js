@@ -25,7 +25,7 @@ exports.config = {
     //
     specs: [
         // ToDo: define location for spec files here
-        "src/features/**/*.feature"
+        "../features/**/*.feature"
     ],
     // Patterns to exclude.
     exclude: [
@@ -157,7 +157,7 @@ exports.config = {
     // Options to be passed to Cucumber.
     // See the full list at https://github.com/cucumber/cucumber-js
     cucumberOpts: {
-        require: ['./src/step-definitions/steps/**/*.js'],
+        require: ['./src/step-definitions/**/*.js'],
         timeout: 60000
     },
 
