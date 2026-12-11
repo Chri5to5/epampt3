@@ -1,5 +1,3 @@
-// src/pageobjects/components/header.component.js
-
 class HeaderComponent {
   get burgerButton() { return $(".hamburger-menu__button"); }
   get burgerContent() { return $("//div[@class='header__content']"); }
