@@ -10,7 +10,7 @@ Feature: EPAM website navigation
     When I open the burger menu
     Then the burger menu content should be displayed
 
-  Scenario Outline: Navigate to a section from the top navigation
+  Scenario Outline: Navigate to a section from the top navigation: <link>
     When I click the "<link>" navigation link
     Then the page title should be "<title>"
 
