@@ -25,7 +25,7 @@ exports.config = {
     //
     specs: [
         // ToDo: define location for spec files here
-        "src/specs/**/*.spec.js"
+        "../specs/**/*.spec.js"
     ],
     // Patterns to exclude.
     exclude: [
