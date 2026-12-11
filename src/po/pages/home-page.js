@@ -1,5 +1,3 @@
-// src/pageobjects/home.page.js
-
 const BasePage = require("./base-page");
 const header = require("../components/header-component");
 
