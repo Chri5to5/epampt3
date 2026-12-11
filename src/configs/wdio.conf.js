@@ -157,7 +157,7 @@ exports.config = {
     // Options to be passed to Cucumber.
     // See the full list at https://github.com/cucumber/cucumber-js
     cucumberOpts: {
-        require: ['./src/steps/**/*.js'],
+        require: ['./src/step-definitions/steps/**/*.js'],
         timeout: 60000
     },
 
